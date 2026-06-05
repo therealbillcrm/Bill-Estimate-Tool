@@ -1,0 +1,24 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "extract-rfp",
+      "type": "shell",
+      "command": "& './.venv-1/Scripts/python.exe' './.github/skills/convert-to-markdown/scripts/extract.py' './docs/rfp-request/RFP - IP Email Inbox and CPI Systems Integration (1).docx' 2>&1",
+      "args": [],
+      "options": {
+        "cwd": "${workspaceFolder}",
+        "shell": {
+          "executable": "pwsh",
+          "args": ["-NoProfile", "-Command"]
+        }
+      },
+      "group": "build",
+      "presentation": {
+        "reveal": "always",
+        "panel": "new"
+      },
+      "problemMatcher": []
+    }
+  ]
+}

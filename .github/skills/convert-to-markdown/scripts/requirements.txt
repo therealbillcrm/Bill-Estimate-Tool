@@ -1,0 +1,14 @@
+# Dependencies for extract.py (the convert-to-markdown skill's extraction step).
+# Install:  pip install -r requirements.txt
+python-pptx>=0.6.23     # .pptx text, tables, images, speaker notes
+python-docx>=1.1.0      # .docx text, headings, tables, inline images
+openpyxl>=3.1.2         # .xlsx cells, formulas, named ranges, embedded images
+pymupdf>=1.24.0         # .pdf text, embedded images, page rasterization (imports as `fitz`)
+Pillow>=10.0.0          # image dimensions + OCR input handling
+
+# Optional — only needed for the --ocr flag (scanned PDFs / image text):
+#   pip install pytesseract
+# pytesseract also requires the Tesseract binary on PATH:
+#   Windows: winget install UB-Mannheim.TesseractOCR
+#   macOS:   brew install tesseract
+#   Linux:   sudo apt-get install tesseract-ocr
